@@ -1,0 +1,11 @@
+# 임시 파일 및 캐시 제거
+__pycache__/
+*.pyc
+temp_raw_hold.jpg
+temp_transparent_hold.png
+detected_object.jpg
+
+# 로컬 테스트용 이미지 및 DB (필요시 제외)
+captured_images/
+english_go.db
+.env
